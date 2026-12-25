@@ -28,3 +28,9 @@ Product visionary, systems thinker, and builder focused on practical web applica
 - **Web & Product Engineering:** fast static & interactive web apps, SEO-first architecture, clean UX.
 - **Automation & Tooling:** AI-assisted workflows, zero-ops client tools, developer utilities.
 - **Systems & Infrastructure:** Linux servers, networking, security hardening, and monitoring.
+
+---
+
+### 💬 Discussions & Feedback
+
+Have a question about one of my projects or want to share an idea? Jump into [Discussions](https://github.com/Mohito-s/Mohito-s/discussions).

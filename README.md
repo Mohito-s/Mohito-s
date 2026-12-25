@@ -29,7 +29,6 @@ Product visionary, systems thinker, and builder focused on practical web applica
 - **Automation & Tooling:** AI-assisted workflows, zero-ops client tools, developer utilities.
 - **Systems & Infrastructure:** Linux servers, networking, security hardening, and monitoring.
 
-Good job 
 ---
 
 ### 💬 Discussions & Feedback

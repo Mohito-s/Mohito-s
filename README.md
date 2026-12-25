@@ -24,6 +24,7 @@ Product visionary, systems thinker, and builder focused on practical web applica
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 - **Web & Product Engineering:** fast static & interactive web apps, SEO-first architecture, clean UX.
 - **Automation & Tooling:** AI-assisted workflows, zero-ops client tools, developer utilities.

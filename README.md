@@ -1,21 +1,21 @@
-# Hi, I'm Monk ([@Mohito-s](https://github.com/Mohito-s)) 👋
+﻿# Hi, I'm Monk ([@Mohito-s](https://github.com/Mohito-s)) ðŸ‘‹
 
 Product visionary, systems thinker, and builder focused on practical web applications, developer tools, and resilient infrastructure.
 
 ---
 
-### 🚀 Featured Public Projects
+### ðŸš€ Featured Public Projects
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
-| [**StroiRaschet**](https://github.com/Mohito-s/StroiRaschet) | `TypeScript` · `Astro` · `Three.js` | Online construction and renovation calculators built to engineering standards (СП/ГОСТ). |
-| [**RepoHero**](https://github.com/Mohito-s/RepoHero) | `TypeScript` | Instant README generator, Mermaid architecture visualizer, social preview cards, and code audit toolkit — 100% client-side, zero-ops. |
-| [**LostinTranslation**](https://github.com/Mohito-s/LostinTranslation) | `TypeScript` | Exploring cultural and semantic context loss across languages. |
+| [**StroiRaschet**](https://github.com/Mohito-s/StroiRaschet) | `TypeScript` Â· `Astro` Â· `Three.js` | Online construction and renovation calculators built to engineering standards (Ð¡ÐŸ/Ð“ÐžÐ¡Ð¢). |
+| [**RepoHero**](https://github.com/Mohito-s/RepoHero) | `TypeScript` | Instant README generator, Mermaid architecture visualizer, social preview cards, and code audit toolkit â€” 100% client-side, zero-ops. |
+| [**LostinTranslation**](https://github.com/Mohito-s/LostinTranslation) | `TypeScript` | Cultural QA middleware, non-Chinese multi-provider API router, MCP server & i18n GitHub Action. |
 | [**Samozanyatost**](https://github.com/Mohito-s/Samozanyatost) | `Web` | Lightweight CMS for managing self-employed billing and invoices. |
 
 ---
 
-### 🛠️ Core Focus & Tech Stack
+### ðŸ› ï¸ Core Focus & Tech Stack
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -32,8 +32,6 @@ Product visionary, systems thinker, and builder focused on practical web applica
    
 ---
 
-Up
+### ðŸ’¬ Discussions & Feedback
 
-### 💬 Discussions & Feedback
-
-Have a question about one of my projects or want to share an idea? Jump into [Discussions](https://github.com/Mohito-s/Mohito-s/discussions) — Q&A is open.
+Have a question about one of my projects or want to share an idea? Jump into [Discussions](https://github.com/Mohito-s/Mohito-s/discussions) â€” Q&A is open.

@@ -32,6 +32,8 @@ Product visionary, systems thinker, and builder focused on practical web applica
    
 ---
 
+Up
+
 ### 💬 Discussions & Feedback
 
 Have a question about one of my projects or want to share an idea? Jump into [Discussions](https://github.com/Mohito-s/Mohito-s/discussions) — Q&A is open.

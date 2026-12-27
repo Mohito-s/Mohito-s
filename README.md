@@ -1,37 +1,24 @@
-﻿# Hi, I'm Monk ([@Mohito-s](https://github.com/Mohito-s)) 👋
+﻿# Monk (`@Mohito-s`)
 
-Product visionary, systems thinker, and builder focused on practical web applications, developer tools, and resilient infrastructure.
+Собираю практичные веб-инструменты, инженерные калькуляторы и утилиты вокруг LLM, локализации и Linux-инфраструктуры.
 
----
+Работаю в формате **AI-assisted engineering** (**Google Gemini** & **Claude Code**): беру на себя продуктовую постановку, архитектуру и ревью, а качество кода держу жёсткими проверками (TypeScript, автотесты, zero-warning сборки и CI).
 
-### 🚀 Featured Public Projects
+### Public Projects
 
-| Project | Stack | Description |
+| Repository | Stack | Focus |
 | :--- | :--- | :--- |
-| [**StroiRaschet**](https://github.com/Mohito-s/StroiRaschet) | `TypeScript` · `Astro` · `Three.js` | Online construction and renovation calculators built to engineering standards (СП/ГОСТ). |
-| [**RepoHero**](https://github.com/Mohito-s/RepoHero) | `TypeScript` | Instant README generator, Mermaid architecture visualizer, social preview cards, and code audit toolkit — 100% client-side, zero-ops. |
-| [**LostinTranslation**](https://github.com/Mohito-s/LostinTranslation) | `TypeScript` | Cultural QA middleware, non-Chinese multi-provider API router, MCP server & i18n GitHub Action. |
-| [**Samozanyatost**](https://github.com/Mohito-s/Samozanyatost) | `Web` | Lightweight CMS for managing self-employed billing and invoices. |
+| [**LostinTranslation**](https://github.com/Mohito-s/LostinTranslation) | `TypeScript` · `Express` · `React 19` | Cultural QA для локализаций (`POST /api/i18n/batch`, CLI `--fix`, GitHub Action), открытый датасет (23 кейса / 8 языков), некитайский API-роутер и интеграции под 6 ИИ-платформ (237 тестов). |
+| [**StroiRaschet**](https://github.com/Mohito-s/StroiRaschet) | `TypeScript` · `Astro` · `Three.js` | Онлайн-калькуляторы строительства и ремонта по СП/ГОСТ с 3D-сценой и статической SEO-архитектурой. |
+| [**RepoHero**](https://github.com/Mohito-s/RepoHero) | `TypeScript` | Клиентская zero-ops утилита: генератор README, Mermaid-визуализация архитектуры и превью-карточки для репозиториев. |
+| [**Samozanyatost**](https://github.com/Mohito-s/Samozanyatost) | `Web` | Лёгкая CMS для учёта счетов самозанятых. |
+
+### Stack & Interests
+
+- **Languages & Web:** TypeScript, JavaScript, Python, Astro, React, Vue, Tailwind CSS
+- **Tooling & Infra:** Node.js, PostgreSQL, Redis, Docker, Linux, GitHub Actions, MCP
+- **Focus:** локализация и i18n QA, прикладной AI-middleware, чистые self-hosted сервисы
 
 ---
 
-### 🛠️ Core Focus & Tech Stack
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-- **Web & Product Engineering:** fast static & interactive web apps, SEO-first architecture, clean UX.
-- **Automation & Tooling:** AI-assisted workflows, zero-ops client tools, developer utilities.
-- **Systems & Infrastructure:** Linux servers, networking, security hardening, and monitoring.
-
----
-
-### 💬 Discussions & Feedback
-
-Have a question about one of my projects or want to share an idea? Jump into [Discussions](https://github.com/Mohito-s/Mohito-s/discussions) — Q&A is open.
+Вопросы и идеи по проектам можно оставить в [Discussions](https://github.com/Mohito-s/Mohito-s/discussions).

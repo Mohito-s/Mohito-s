@@ -21,4 +21,4 @@
 
 ---
 
-Вопросы и идеи по проектам можно оставить в [Discussions](https://github.com/Mohito-s/Mohito-s/discussions).
+Вопросы и идеи по проектам — в [Discussions](https://github.com/Mohito-s/Mohito-s/discussions) или Telegram: [@ElfVoin](https://t.me/ElfVoin).
